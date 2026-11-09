@@ -1,4 +1,4 @@
-# AI Agents Intensive (Agents Week 2026, ШАД) — конспект
+# [Agents Week](https://shad.yandex.ru/agentsweek)
 ## Содержание
 
 - [Лекция 1.1. Введение в AI-агентов и LLM](#лекция-11-введение-в-ai-агентов-и-llm)
